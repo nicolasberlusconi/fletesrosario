@@ -121,7 +121,7 @@
     "primary_volume": 40,
     "secondary": [],
     "total_volume": 40,
-    "used": false
+    "used": true
   },
   {
     "slug": "muebles-pesados",

@@ -1,0 +1,29 @@
+{
+  "keyword": "como mover muebles pesados",
+  "fecha": "2026-12-01",
+  "fuente": "google.com.ar, gl=ar, hl=es-419 (navegador de la app); salteados shopping, videos, Reddit, Quora, Instagram y la nota de humor de The New Yorker",
+  "serp_features": ["productos patrocinados", "videos", "videos cortos", "visión general creada por IA", "más preguntas", "también se buscó"],
+  "people_also_ask": ["¿Cómo puedo mover objetos pesados?", "¿Qué herramientas se pueden utilizar para mover muebles pesados?", "¿Cómo mover un armario grande sin desmontarlo?", "¿Qué usamos para mover objetos pesados?"],
+  "tambien_se_busco": ["como mover un mueble pesado sin ruedas", "como levantar un mueble pesado del suelo", "deslizadores para muebles pesados", "como mover un ropero pesado", "como mover muebles pesados solos", "como subir un mueble pesado a un segundo piso"],
+  "top3": [
+    {"pos": 1, "url": "https://www.surfaceshields.com/es/blog/5-ways-to-move-heavy-furniture/", "pais": "US (traducido)", "palabras": 720, "imagenes": 10, "faq": false,
+     "h2": ["Técnicas adecuadas para mover muebles pesados", "1. Mide tu espacio y planifica tu mudanza", "2. Utilizar deslizadores de muebles", "3. Construye una rampa", "4. Desmontar y volver a montar artículos voluminosos", "5. Contratar mudanzas profesionales"],
+     "nota": "Traducción automática con errores; vende protectores de piso para obras. Sin fuentes."},
+    {"pos": 2, "url": "https://es.wikihow.com/Mover-muebles-pesados-t%C3%BA-solo", "pais": "US (traducido)", "palabras": 2350, "imagenes": 15, "faq": false,
+     "h2": ["Desarma los artículos más grandes", "Envuelve los muebles delicados", "Date espacio para maniobrar", "Deslizadores", "Plataforma rodante", "Correa de levantamiento", "Rampa del camión", "Dobla las rodillas, no la espalda", "No superes tus límites", "Ten cuidado con las escaleras"],
+     "nota": "El más completo, pensado para mudarse solo en EE.UU. (alquilar camión con rampa). 'No superes tus límites' sin ningún número ni fuente oficial."},
+    {"pos": 3, "url": "https://slipstickfeet.com/how-to-move-heavy-furniture-without-scratching-your-floors-a-step-by-step-guide/", "pais": "US (inglés)", "palabras": 820, "imagenes": 1, "faq": false,
+     "h2": ["Preparation: the key to success", "Assess your furniture and space", "Clear the path", "Gather necessary tools and materials", "Protect your floors"],
+     "nota": "Enfocado en no rayar el piso; vende deslizadores. Consejos de postura sin fuente."}
+  ],
+  "lo_que_cubren_todos": ["medir y despejar el camino", "deslizadores", "desarmar", "doblar las rodillas", "pedir ayuda"],
+  "lo_que_falta_y_vamos_a_agregar": [
+    "Cifras oficiales: peso máximo de referencia 25 kg (hombres 20-45) y 20 kg (mujeres 20-45) en condiciones ideales, guía técnica INSST 2024 / ISO 11228-1",
+    "Por qué levantar entre dos no duplica la capacidad: dos personas = 2/3 de la suma, tres = la mitad (INSST)",
+    "Empujar con las manos entre la altura de los nudillos y los hombros; arranque y apoyo como momentos de más riesgo (INSST)",
+    "Escaleras de edificio y calor del verano como factores de riesgo con fuente (INSST)",
+    "Contexto Rosario: palier, ascensor chico, consorcio, izamiento por balcón; cuándo conviene un equipo",
+    "FAQs en español rioplatense y reseña real de cliente"
+  ],
+  "objetivo": {"palabras_min": 1400, "imagenes": "3", "faqs": "6"}
+}
