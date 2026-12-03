@@ -132,7 +132,7 @@
     "primary_volume": 20,
     "secondary": [],
     "total_volume": 20,
-    "used": false
+    "used": true
   },
   {
     "slug": "desarmar-placard",

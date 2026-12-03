@@ -1,0 +1,29 @@
+{
+  "keyword": "como desarmar un placard de melamina",
+  "fecha": "2026-12-02",
+  "fuente": "google.com.ar, gl=ar, hl=es-419 (navegador de la app); salteados videos de YouTube/TikTok/Facebook/Instagram, Reddit y grupos de Facebook. La página 1 tenía un solo orgánico web: los otros dos salen de la página 2",
+  "serp_features": ["video destacado", "visión general creada por IA", "videos cortos", "imágenes", "también se buscó"],
+  "people_also_ask": [],
+  "tambien_se_busco": ["como desarmar un armario sin tornillos", "como desarmar un ropero antiguo", "como desarmar un mueble modular", "despiece de muebles de melamina pdf"],
+  "top3": [
+    {"pos": 1, "url": "https://armadofast.com/mudanza-desarme-arme-muebles/", "pais": "AR", "palabras": 3200, "imagenes": 0, "faq": true,
+     "h2": ["Cuándo desarmar muebles para una mudanza", "Qué muebles se pueden desarmar y cuáles no", "Cómo preparar el desarme", "Paso a paso del desarme de muebles", "Transporte seguro de las piezas", "Rearme en el nuevo domicilio", "Errores comunes en mudanzas con muebles", "Preguntas frecuentes"],
+     "nota": "El más completo, pero sin tildes, sin imágenes de contenido, sin fuentes y con cifras sin respaldo (cantidad de desarmes, tiempos) que se contradicen entre secciones. Habla de excéntricas pero no de bisagras clip ni correderas."},
+    {"pos": 2, "url": "https://mudanzasts.com/blog/como-desarmar-un-ropero-de-melamina/", "pais": "PE", "palabras": 1400, "imagenes": 2, "faq": true,
+     "h2": ["Herramientas y materiales", "Antes de empezar: reconoce las uniones", "El orden para desarmarlo", "Cómo rotular las piezas y guardar los tornillos", "Roperos de 6 puertas y roperos grandes", "Roperos antiguos de madera maciza", "Desarmar y armar de nuevo", "Errores comunes", "Preguntas frecuentes", "Fuentes"],
+     "nota": "El más técnico, con fuentes de Blum, Hettich y Häfele. Orientado a Lima. No menciona la fijación a la pared ni qué hacer con el placard empotrado de puertas corredizas."},
+    {"pos": 3, "url": "https://www.mudanzasgonzalez.com/consejos-para-montar-y-desmontar-muebles-durante-una-mudanza/", "pais": "ES", "palabras": 700, "imagenes": 1, "faq": false,
+     "h2": ["Cómo hacer un desmontaje y montaje de muebles perfecto", "Opta por una empresa de mudanzas profesional como la nuestra"],
+     "nota": "Genérico, de España (móvil, rotulador). Sin herrajes, sin rearme, sin fuentes."}
+  ],
+  "lo_que_cubren_todos": ["vaciar el mueble", "fotografiar antes de desarmar", "etiquetar piezas", "tornillos en bolsas", "orden inverso al armado", "proteger los paneles"],
+  "lo_que_falta_y_vamos_a_agregar": [
+    "Diferencia entre placard empotrado (frente de obra con puertas corredizas) y ropero de melamina exento: qué se desarma y qué se queda",
+    "Herraje por herraje con la palabra del fabricante: bisagra clip (Blum: abrir la puerta del todo, tirar de la palanca, separar de la base), excéntrica Rastex (Hettich: destornillador plano, Pozidriv PZ3 o Allen 4), correderas con traba (Blum TANDEM)",
+    "Anclaje a la pared al rearmar, con la recomendación oficial de la CPSC (Anchor It!) y que los agujeros se tapan al irse",
+    "Contexto Rosario: ascensor chico y palier, cuándo un placard entero no pasa y conviene izar o desarmar; desarme y armado incluidos en la mudanza",
+    "Cuándo NO desarmar: melamina hinchada o con agujeros gastados, y por qué cada desarme castiga el aglomerado (sin inventar cifras)",
+    "FAQs en rioplatense y reseña real de cliente"
+  ],
+  "objetivo": {"palabras_min": 1400, "imagenes": "3", "faqs": "6"}
+}
