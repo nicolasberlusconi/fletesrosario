@@ -1,0 +1,71 @@
+{
+  "keyword": "cambio de titularidad epe",
+  "fecha": "2026-12-08",
+  "fuente": "google.com.ar (hl=es-419, gl=ar) desde el navegador integrado, sin CAPTCHA. Salteados Instagram, Facebook, Scribd y Reddit",
+  "serp_features": [
+    "Visión general creada por IA (cita santafe.gob.ar)",
+    "Más preguntas",
+    "También se buscó: inquilinos, requisitos, costo"
+  ],
+  "people_also_ask": [
+    "¿Cuánto cuesta hacer el cambio de titularidad de la EPE?",
+    "¿Cuál es el número de WhatsApp de la oficina virtual de EPE?",
+    "¿Cómo dar de alta la luz epe?",
+    "¿Cómo puedo presentar un reclamo a la EPE virtual?",
+    "¿Qué necesito para cambiar la titularidad del gas?",
+    "¿Cómo cambiar el titular de un recibo de agua?"
+  ],
+  "top3": [
+    {
+      "pos": 1,
+      "url": "https://www.epe.santafe.gov.ar/oficinavirtual",
+      "pais": "AR",
+      "palabras": 20,
+      "imagenes": 0,
+      "faq": false,
+      "h2": [],
+      "nota": "Pantalla de login de la Oficina Virtual: no explica requisitos ni pasos"
+    },
+    {
+      "pos": 2,
+      "url": "https://www.santafe.gob.ar/noticias/noticia/275799/",
+      "pais": "AR",
+      "palabras": 330,
+      "imagenes": 1,
+      "faq": false,
+      "h2": [],
+      "nota": "Nota de prensa de 2022: documentación y depósito en garantía; sin pasos detallados ni otros servicios"
+    },
+    {
+      "pos": 3,
+      "url": "https://www.rosario3.com/informaciongeneral/Ahora-los-tramites-de-altas-y-cambios-de-titularidad-de-la-EPE-son-unicamente-virtuales-como-se-hace-20250901-0073.html",
+      "pais": "AR",
+      "palabras": 300,
+      "imagenes": 2,
+      "faq": false,
+      "h2": [
+        "Cómo se hace el trámite en la oficina virtual de la EPE"
+      ],
+      "nota": "Noticia de sept-2025: el trámite pasa a ser virtual; no lista requisitos"
+    }
+  ],
+  "lo_que_cubren_todos": [
+    "que el trámite se hace en la Oficina Virtual o la app",
+    "(solo la nota oficial) documentación a subir"
+  ],
+  "lo_que_falta_y_vamos_a_agregar": [
+    "Los tres servicios de Rosario en una sola guía: EPE, Litoralgas y Aguas Santafesinas, cada uno con su fuente oficial",
+    "Diferencia entre cambio de titularidad, alta y baja",
+    "Qué hacer si no tenés la factura (correo a la EPE con los datos que pide la nota oficial; punto de suministro en ASSA)",
+    "Inquilinos: depósito en garantía de la EPE, contrato con sellado en Litoralgas",
+    "Orden recomendado alrededor de la mudanza y el cruce con el cambio de domicilio del DNI (Litoralgas acepta el DNI actualizado como única documentación)",
+    "Seguridad del gas: revisión por gasista matriculado (recomendación de Litoralgas)",
+    "Cierre de la oficina de Rioja 1339 en Rosario (ago-2026)",
+    "FAQs con schema, imágenes y reseña real"
+  ],
+  "objetivo": {
+    "palabras_min": 1300,
+    "imagenes": "3",
+    "faqs": "8"
+  }
+}

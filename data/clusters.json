@@ -16,7 +16,27 @@
       "tramite cambio de domicilio",
       "anses cambio de domicilio"
     ],
-    "total_volume": 9180,
+    "total_volume": 9200,
+    "used": true
+  },
+  {
+    "slug": "titularidad-servicios",
+    "title": "Cambio de titularidad de luz, gas y agua al mudarte en Rosario (EPE, Litoral Gas, Aguas Santafesinas)",
+    "requires_data": [],
+    "notes": "Trámites: cada requisito, costo o plazo solo con fuente oficial verificada con fecha de consulta (santafe.gob.ar, epe.santafe.gov.ar, sitio de Litoral Gas, sitio de Aguas Santafesinas, ENARGAS/argentina.gob.ar). Solo empresas que operan en Rosario; nada de Naturgy, Ecogas, Camuzzi, Edesur. No afirmar montos de cargos si la fuente no los publica.",
+    "primary": "cambio de titularidad epe",
+    "primary_volume": 720,
+    "secondary": [
+      "epe cambio de titularidad",
+      "cambiar titularidad epe",
+      "cambio de titularidad litoral gas",
+      "litoral gas cambio de titularidad",
+      "cambio de titularidad aguas santafesinas",
+      "epe cambio de titularidad online",
+      "cambio de titularidad luz",
+      "cambio de titularidad gas"
+    ],
+    "total_volume": 3610,
     "used": true
   },
   {
@@ -113,6 +133,20 @@
     "used": true
   },
   {
+    "slug": "subir-muebles-balcon",
+    "title": "Cómo subir un sillón o un mueble por el balcón",
+    "requires_data": [],
+    "notes": "Servicio que Mario ofrece (izamiento): linkear /izamiento-muebles-rosario.html y no duplicarla (dupcheck). No dar instrucciones para que un particular ice cargas en altura: explicar cuándo hace falta, qué se evalúa (medidas, balcón, vereda, permiso del consorcio) y por qué lo hace un equipo. Seguridad solo con fuente oficial (SRT). Sin precios.",
+    "primary": "como subir un sillon por el balcon",
+    "primary_volume": 20,
+    "secondary": [
+      "subir sillon por balcon",
+      "subir muebles por balcon"
+    ],
+    "total_volume": 90,
+    "used": false
+  },
+  {
     "slug": "mudanza-mascotas",
     "title": "Mudarse con gatos y perros",
     "requires_data": [],
@@ -122,6 +156,19 @@
     "secondary": [],
     "total_volume": 40,
     "used": true
+  },
+  {
+    "slug": "desarmar-cama",
+    "title": "Cómo desarmar una cama o sommier para la mudanza",
+    "requires_data": [],
+    "notes": "Servicio que Mario ofrece (desarme/armado). Herrajes y pasos con fuente de fabricante cuando se cite algo técnico. Sin precios. No pisar el post del placard: linkearlo.",
+    "primary": "como desarmar una cama",
+    "primary_volume": 20,
+    "secondary": [
+      "como desarmar una cama de madera"
+    ],
+    "total_volume": 40,
+    "used": false
   },
   {
     "slug": "muebles-pesados",
@@ -143,6 +190,6 @@
     "primary_volume": 20,
     "secondary": [],
     "total_volume": 20,
-    "used": false
+    "used": true
   }
 ]

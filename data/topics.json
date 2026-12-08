@@ -71,5 +71,31 @@
     "prefer": "^como desarmar un placard de melamina$",
     "requires_data": [],
     "notes": "Servicio que Mario ofrece (desarme/armado). Herrajes y pasos con fuente de fabricante de herrajes o del mueble cuando se cite algo técnico. Sin precios."
+  },
+  {
+    "slug": "titularidad-servicios",
+    "title": "Cambio de titularidad de luz, gas y agua al mudarte en Rosario (EPE, Litoral Gas, Aguas Santafesinas)",
+    "pattern": "titularidad|cambio (de )?titular|cambiar (de |el )?titular",
+    "prefer": "^cambio de titularidad epe$",
+    "exclude": "naturgy|ecogas|camuzzi|metrogas|edesur|edenor|endesa|fenosa|gasnor|gas nea|energia xx|curenergia|totalenergies|total energies|gas power|gas del estado|fallecimiento|contrato",
+    "requires_data": [],
+    "notes": "Trámites: cada requisito, costo o plazo solo con fuente oficial verificada con fecha de consulta (santafe.gob.ar, epe.santafe.gov.ar, sitio de Litoral Gas, sitio de Aguas Santafesinas, ENARGAS/argentina.gob.ar). Solo empresas que operan en Rosario; nada de Naturgy, Ecogas, Camuzzi, Edesur. No afirmar montos de cargos si la fuente no los publica."
+  },
+  {
+    "slug": "desarmar-cama",
+    "title": "Cómo desarmar una cama o sommier para la mudanza",
+    "pattern": "desarmar.*(cama|somier|sommier|litera|cucheta)",
+    "prefer": "^como desarmar una cama$",
+    "exclude": "elastica|ikea",
+    "requires_data": [],
+    "notes": "Servicio que Mario ofrece (desarme/armado). Herrajes y pasos con fuente de fabricante cuando se cite algo técnico. Sin precios. No pisar el post del placard: linkearlo."
+  },
+  {
+    "slug": "subir-muebles-balcon",
+    "title": "Cómo subir un sillón o un mueble por el balcón",
+    "pattern": "(subir|bajar).*(balcon|ventana)",
+    "prefer": "^como subir un sillon por el balcon$",
+    "requires_data": [],
+    "notes": "Servicio que Mario ofrece (izamiento): linkear /izamiento-muebles-rosario.html y no duplicarla (dupcheck). No dar instrucciones para que un particular ice cargas en altura: explicar cuándo hace falta, qué se evalúa (medidas, balcón, vereda, permiso del consorcio) y por qué lo hace un equipo. Seguridad solo con fuente oficial (SRT). Sin precios."
   }
 ]
