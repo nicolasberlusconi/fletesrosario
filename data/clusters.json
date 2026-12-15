@@ -144,7 +144,7 @@
       "subir muebles por balcon"
     ],
     "total_volume": 90,
-    "used": false
+    "used": true
   },
   {
     "slug": "mudanza-mascotas",
@@ -167,6 +167,17 @@
     "secondary": [
       "como desarmar una cama de madera"
     ],
+    "total_volume": 40,
+    "used": false
+  },
+  {
+    "slug": "mudanza-lluvia",
+    "title": "Mudanza con lluvia: qué pasa si llueve el día de la mudanza",
+    "requires_data": [],
+    "notes": "Usar SOLO la política real de references/opinions.md (Mudanza con lluvia, 9-dic-2026): lluvia aceptable se hace con nylon y film; lluvia fuerte se avisa y se busca otro horario; tormenta se reprograma; izamiento no se hace con lluvia fuerte. No afirmar si reprogramar tiene costo. Pronóstico/alertas solo con fuente oficial (SMN, argentina.gob.ar). Sin precios.",
+    "primary": "mudanza con lluvia",
+    "primary_volume": 40,
+    "secondary": [],
     "total_volume": 40,
     "used": false
   },

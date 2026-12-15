@@ -1,0 +1,30 @@
+{
+  "keyword": "como subir un sillon por el balcon",
+  "fecha": "2026-12-15",
+  "fuente": "google.com.ar, gl=ar, hl=es-419 (navegador de la app); salteados Instagram (@subiloporelbalcon), Reddit (r/AskArgentina), videos de TikTok/Instagram y anuncios",
+  "serp_features": ["resultados patrocinados (fletes de Rosario)", "videos", "videos cortos", "visión general creada por IA", "imágenes", "también se buscó"],
+  "people_also_ask": [],
+  "tambien_se_busco": ["Subir muebles con soga", "Subir muebles por escalera", "Polea para subir muebles", "Como subir un sillón por las escaleras", "Como subir muebles a un segundo piso", "Elevaciones por balcón", "Subir heladera por escalera"],
+  "top3": [
+    {"pos": 1, "url": "https://www.transportesargentinos.com.ar/mudanzas-en-altura/", "pais": "AR (CABA y GBA)", "palabras": 650, "imagenes": 0, "faq": true,
+     "h2": ["Subimos muebles con soga por balcón o ventana", "¿Cómo realizamos una mudanza en altura?", "No improvises una maniobra en altura", "¿Qué muebles se pueden subir con soga?", "¿Cuánto cuesta subir muebles por balcón?", "Antes de contratar un izaje", "Cotizá tu mudanza en altura"],
+     "nota": "Página de servicio, casi toda llamadas a cotizar. Sin altura, sin consorcio, sin clima, sin vereda, sin fuentes."},
+    {"pos": 2, "url": "https://www.subiloporelbalcon.com.ar/", "pais": "AR (CABA y GBA)", "palabras": 1500, "imagenes": 13, "faq": true,
+     "h2": ["Pasar la puerta es solo el primer obstáculo.", "Lo que no entra por adentro, lo subimos o lo bajamos por afuera.", "A mano o mecanizado. La diferencia es el riesgo.", "¿Qué necesitás subir o bajar?", "Para vos, cuatro pasos. Detrás, todo un oficio.", "Trabajos reales. Resultados reales.", "¿Dónde trabajamos?", "Preguntas frecuentes."],
+     "nota": "Home de una empresa con plataforma mecanizada (hasta 30 m y 300 kg según ellos). Muy comercial; menciona documentación del consorcio y seguros. Sin clima, sin permisos de vereda, sin normas."},
+    {"pos": 3, "url": "https://gruasrosano.com/blog/como-se-suben-muebles-por-el-balcon-con-grua", "pais": "UY (Maldonado / Punta del Este)", "palabras": 1100, "imagenes": 0, "faq": true,
+     "h2": ["Puntos clave", "¿Cuándo conviene subir muebles por el balcón con grúa?", "¿Cómo se toma el mueble para que no se dañe?", "¿Qué grúa hace falta?", "¿Qué hay que revisar en el balcón antes de la mudanza?", "¿Qué tiene que estar listo abajo el día de la maniobra?", "¿Se pueden bajar muebles viejos en la misma visita?", "¿Qué mandar para cotizar?", "Preguntas frecuentes"],
+     "nota": "La guía más informativa, pero con grúa y de Uruguay. Sin imágenes, sin normativa, sin criterio de clima."}
+  ],
+  "tambien_analizado": {"pos": 4, "url": "https://mudanzasatenas.com.ar/servicio-de-izaje-como-subir-muebles-por-balcon/", "nota": "CABA, ~1000 palabras, 4 FAQs. Única que cita normativa (Decreto 351/79 y Res. 295/2003). Sin clima ni vereda."},
+  "lo_que_cubren_todos": ["cuándo hace falta izar (escalera angosta, ascensor chico)", "mandar medidas y fotos para cotizar", "proteger el mueble antes", "que lo haga personal con experiencia"],
+  "lo_que_falta_y_vamos_a_agregar": [
+    "Qué medir exactamente para saber si hace falta izar: no solo la puerta, la diagonal del sillón y el giro del palier, más el balcón (baranda, puerta-balcón) y la vereda",
+    "El consorcio con fuente legal: fachada y balcones como partes comunes y reglamento de propiedad horizontal (Código Civil y Comercial)",
+    "Clima: política real de la empresa (no se iza con lluvia fuerte ni tormenta) y alertas oficiales del SMN",
+    "Seguridad con fuente oficial argentina (normativa de higiene y seguridad / SRT), explicada como motivo para no improvisarlo, sin instrucciones de izaje",
+    "Contexto Rosario: palier, edificios sin ascensor de carga, pisos bajos y medios con soga y honestidad cuando conviene otra alternativa",
+    "Alternativas antes de izar (patas, respaldo desmontable, desarme) y reseña real de cliente"
+  ],
+  "objetivo": {"palabras_min": 1400, "imagenes": "3", "faqs": "6"}
+}

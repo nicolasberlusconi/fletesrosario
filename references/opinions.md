@@ -11,6 +11,13 @@
 - **No se ofrece guardamuebles.**
 - **Desinstalación e instalación de aire acondicionado: se cotiza según dificultad** (ubicación de la unidad en la casa vieja y en la nueva, tamaño del equipo, etc.), dentro del presupuesto de la mudanza. No va "incluida" ni es gratis. (Nico, 27-oct-2026)
 
+- **Mudanza con lluvia** (Nico, 9-dic-2026):
+  - Lluvia aceptable: la mudanza se hace igual; se protegen muebles y bultos con nylon y film.
+  - Lluvia fuerte o torrencial: se le avisa al cliente que es más complicado (se puede ensuciar, puede pasar algo de agua) y se trata de coordinar otro horario.
+  - Depende del acceso: si la casa tiene cochera o un lugar donde el camión pueda entrar, cambia la situación (es poco común).
+  - Tormenta grande: se reprograma. Izamiento de muebles con tormenta o lluvia fuerte: no se hace.
+  - NO se sabe si reprogramar tiene costo para el cliente: no afirmar nada sobre eso.
+
 ## TODO — necesito de Mario
 - TODO: ¿qué es lo que más ve que la gente hace mal al embalar?
 - TODO: ¿qué recomendaría nunca hacer en una mudanza?

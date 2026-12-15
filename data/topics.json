@@ -97,5 +97,13 @@
     "prefer": "^como subir un sillon por el balcon$",
     "requires_data": [],
     "notes": "Servicio que Mario ofrece (izamiento): linkear /izamiento-muebles-rosario.html y no duplicarla (dupcheck). No dar instrucciones para que un particular ice cargas en altura: explicar cuándo hace falta, qué se evalúa (medidas, balcón, vereda, permiso del consorcio) y por qué lo hace un equipo. Seguridad solo con fuente oficial (SRT). Sin precios."
+  },
+  {
+    "slug": "mudanza-lluvia",
+    "title": "Mudanza con lluvia: qué pasa si llueve el día de la mudanza",
+    "pattern": "lluvia|llueve|lloviendo",
+    "prefer": "^mudanza con lluvia$",
+    "requires_data": [],
+    "notes": "Usar SOLO la política real de references/opinions.md (Mudanza con lluvia, 9-dic-2026): lluvia aceptable se hace con nylon y film; lluvia fuerte se avisa y se busca otro horario; tormenta se reprograma; izamiento no se hace con lluvia fuerte. No afirmar si reprogramar tiene costo. Pronóstico/alertas solo con fuente oficial (SMN, argentina.gob.ar). Sin precios."
   }
 ]
