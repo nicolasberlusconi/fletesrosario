@@ -1,0 +1,29 @@
+{
+  "keyword": "como desarmar una cama",
+  "fecha": "2026-12-22",
+  "fuente": "google.com.ar, gl=ar, hl=es-419 (navegador de la app). La página 1 es entera de videos (YouTube, TikTok, Instagram, Facebook) más la visión general de IA; la página 2 trae Reddit, más videos y aldezalde.es (cama nido). Los primeros orgánicos web de artículos completos están en la página 3. Salteados videos, redes y foros (Reddit, Leroy Merlin comunidad)",
+  "serp_features": ["visión general creada por IA", "videos", "videos cortos", "más preguntas", "también se buscó"],
+  "people_also_ask": ["¿Qué llave se usa para desarmar una cama?", "¿Se puede desmontar la base de una cama?", "¿Cómo se desarma una cama clínica?", "¿Cómo desmontar una cama de nido?"],
+  "tambien_se_busco": ["como desarmar una cama de metal", "como desarmar una cama con cajones", "como desarmar una cama rebatible", "como desarmar una cama cucheta", "como desmontar una cama cuna", "como desarmar un somier", "como desarmar una litera de madera", "como desarmar una litera de metal"],
+  "top3": [
+    {"pos": 1, "url": "https://rjbmudanzas.es/desmontar-cama-mudanza/", "pais": "ES", "palabras": 1960, "imagenes": 10, "faq": true,
+     "h2": ["Qué herramientas hacen falta para desmontar una cama", "En qué orden se desmonta una cama", "Cómo desmontar cada tipo de cama", "Tornillería: el detalle que más tiempo ahorra", "Cómo volver a montar la cama en la casa nueva", "¿Cuándo merece la pena dejarlo a profesionales?", "Dudas habituales al desmontar una cama"],
+     "nota": "Resultado de vaciados.limpiezasexpress.com que redirige a rjbmudanzas.es (Madrid). El más completo: tabla de pasos y de tipos de unión (gancho, Allen, perno, espiga). Español de España (somier, canapé, litera), dice '15 o 20 minutos' sin fuente y no cita fabricantes."},
+    {"pos": 2, "url": "https://www.fixmovehaul.com/es/blog/desarmar-cama-mudanza", "pais": "US", "palabras": 1500, "imagenes": 4, "faq": false,
+     "h2": ["Puntos clave", "¿Qué herramientas y materiales necesitas para desmontar una cama?", "¿Cuál es el orden correcto para desmontar un marco de cama?", "¿Cómo cambia el proceso según el tipo de cama?", "¿Cómo empacar y cargar las piezas de la cama para transportarlas?", "¿Cómo volver a armar una cama y comprobar que es segura?", "¿Cuándo contratar profesionales para desmontar una cama?", "Fuentes"],
+     "nota": "Empresa de Florida, traducción. Fuentes en inglés de blogs de mudanza, tiempos '15 a 60 minutos' sin respaldo sólido, cifras de marketing sin fuente. Sin FAQ."},
+    {"pos": 3, "url": "http://aldezalde.es/como-desmontar-cama-nido/", "pais": "ES", "palabras": null, "imagenes": null, "faq": null,
+     "h2": [],
+     "nota": "Solo cama nido (Bilbox). No cargó por error TLS al analizarla; cubre un solo tipo de cama."}
+  ],
+  "lo_que_cubren_todos": ["sacar ropa de cama y colchón", "fotos antes de desarmar", "orden: base, largueros, respaldo y piecera", "tornillos en bolsas rotuladas", "pedir ayuda para sostener los largueros"],
+  "lo_que_falta_y_vamos_a_agregar": [
+    "Vocabulario y camas de Argentina: sommier (base + colchón) vs. cama de madera con elástico de listones, cucheta, cama con cajones/baulera",
+    "Herraje de enganche con fuente de fabricante (Hettich: pieza izquierda y derecha, 'hook in assembly') y por qué se suelta levantando, no tirando",
+    "Colchón: no doblar el de resortes, con la palabra del fabricante (Sealy)",
+    "Contexto Rosario: ascensor chico y palier angosto, base de sommier o respaldo grande que no entra; cuándo se iza por el balcón",
+    "Qué hacemos nosotros (desarme y armado dentro de la mudanza, sin precios) y reseña real de cliente",
+    "Sin tiempos ni cifras inventadas; FAQs de 'Más preguntas' en rioplatense"
+  ],
+  "objetivo": {"palabras_min": 1400, "imagenes": "3", "faqs": "6"}
+}
