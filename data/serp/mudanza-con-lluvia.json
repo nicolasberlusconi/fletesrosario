@@ -1,0 +1,89 @@
+{
+  "keyword": "mudanza con lluvia",
+  "fecha": "2026-12-29",
+  "fuente": "google.com.ar, gl=ar, hl=es-419 (navegador de la app); salteados videos cortos (TikTok, Instagram, YouTube)",
+  "serp_features": [
+    "visión general creada por IA",
+    "más preguntas",
+    "videos cortos",
+    "también se buscó"
+  ],
+  "people_also_ask": [
+    "¿Qué significa una mudanza con lluvia?",
+    "¿Cuánto tarda en secar el cemento si llueve?",
+    "¿Qué pasa si el cemento se moja con lluvia?",
+    "¿Qué significa cuando llueve en lo espiritual?"
+  ],
+  "tambien_se_busco": [
+    "Ver una mudanza trae suerte",
+    "Que significa ver una mudanza ajena",
+    "Mudanza significado espiritual"
+  ],
+  "top3": [
+    {
+      "pos": 1,
+      "url": "https://www.transportesargentinos.com.ar/que-sucede-si-llueve-el-dia-de-mi-mudanza/",
+      "pais": "AR (CABA y GBA)",
+      "palabras": 750,
+      "imagenes": 0,
+      "faq": false,
+      "h2": [
+        "La lluvia no siempre obliga a suspender una mudanza",
+        "Cómo se protegen los muebles y los objetos",
+        "El ritmo de trabajo puede cambiar un poco",
+        "Los accesos del edificio también se cuidan",
+        "Cuándo sí conviene evaluar una reprogramación",
+        "Un imprevisto que se puede manejar con tranquilidad"
+      ],
+      "nota": "El único argentino. Genérico: no dice qué hace la empresa con cada intensidad de lluvia, ni cómo mirar el pronóstico, ni qué prepara el cliente. Sin fuentes, sin imágenes, sin FAQ."
+    },
+    {
+      "pos": 2,
+      "url": "https://www.mudanzaslopez.net/blog/informacion-util/que-ocurre-si-el-dia-de-tu-mudanza-llueve",
+      "pais": "ES (Barcelona)",
+      "palabras": 207,
+      "imagenes": 0,
+      "faq": false,
+      "h2": [],
+      "nota": "Nota muy corta: cartón de varias capas, mantas, acercar el camión, parar cuando llueve fuerte. Sin estructura."
+    },
+    {
+      "pos": 3,
+      "url": "https://mudanzasfedericoramos.es/mudanza-temporada-lluvia/",
+      "pais": "ES (Las Palmas)",
+      "palabras": 880,
+      "imagenes": 3,
+      "faq": false,
+      "h2": [
+        "¿Cómo proteger tus pertenencias en una mudanza con lluvia?",
+        "Consejos para mudanzas en invierno",
+        "La organización es la clave de cualquier mudanza"
+      ],
+      "nota": "Film de embalar, proteger pisos, plataforma elevadora con precaución. Español de España, sin pronóstico ni política de reprogramación."
+    }
+  ],
+  "tambien_analizado": {
+    "pos": 4,
+    "url": "https://trallero.com/ (mudanzas en días lluviosos)",
+    "nota": "ES. Pisos resbaladizos, cartones y alfombras absorbentes. Solo se leyó el fragmento del resultado."
+  },
+  "lo_que_cubren_todos": [
+    "la mudanza con lluvia normal se hace",
+    "proteger muebles con mantas y film",
+    "cuidar pisos y accesos",
+    "con tormenta fuerte se evalúa reprogramar"
+  ],
+  "lo_que_falta_y_vamos_a_agregar": [
+    "Política concreta de la empresa por intensidad: lluvia aceptable, lluvia fuerte, tormenta, e izamiento",
+    "Cómo leer el pronóstico y las alertas oficiales del SMN (niveles verde/amarillo/naranja/rojo y avisos a muy corto plazo), con fuente",
+    "Qué prepara el cliente la noche anterior (cajas, ropa, electrónica, colchones), dado que la empresa no hace embalaje completo",
+    "Contexto Rosario: camión en la calle, cochera, palier, ascensor y consorcio; izamiento por balcón",
+    "Qué hacer al llegar si algo se mojó, y FAQs (ninguno de los 3 tiene)",
+    "Reseña real de cliente y la opinión de fecha flexible"
+  ],
+  "objetivo": {
+    "palabras_min": 1400,
+    "imagenes": "3",
+    "faqs": "7"
+  }
+}
